@@ -1,5 +1,7 @@
 # Zen's Kiro Powers
 
+[![Support this project on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/silentimperium)
+
 A comprehensive collection of Kiro Powers for AWS development, organized by service category. Each power provides MCP server configurations, documentation, and steering files for specific AWS service domains.
 
 ## Quick Start
